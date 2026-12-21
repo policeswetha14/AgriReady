@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/.next/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+backend/agri_schemes.db
+
+# Environment and local data
+.env
+.env.local
+.env.*.local
+
+# Logs and editor data
+*.log
+.vscode/
